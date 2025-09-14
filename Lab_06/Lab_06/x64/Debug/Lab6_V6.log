@@ -1,0 +1,8 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: The intermediate directory (Lab_06\x64\Debug\) contains files shared from another project (Lab6_V6.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  GraphAddInstr.cpp
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №6\Lab_06\PathUtil.h(7,14): warning C4091: 'static ': ignored on left of 'FileValidator' when no variable is declared
+  (compiling source file 'GraphAddInstr.cpp')
+  
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №6\Lab_06\GraphAddInstr.cpp(49,71): warning C4018: '>': signed/unsigned mismatch
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №6\Lab_06\GraphAddInstr.cpp(85,24): warning C4018: '<': signed/unsigned mismatch
+  Lab6_V6.vcxproj -> C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №6\Lab_06\x64\Debug\Lab_06.exe

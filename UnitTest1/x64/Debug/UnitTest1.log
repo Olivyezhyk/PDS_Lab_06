@@ -1,0 +1,8 @@
+﻿  UnitTest1.cpp
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №6\Lab_06\GraphAdding.h(7,14): warning C4091: 'static ': ignored on left of 'CreateGraph' when no variable is declared
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №6\Lab_06\GraphReader.h(10,14): warning C4091: 'static ': ignored on left of 'GraphReader' when no variable is declared
+  (compiling source file '/UnitTest1.cpp')
+  
+  UnitTest1.vcxproj -> C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №6\Lab_06\x64\Debug\UnitTest1.dll

@@ -1,0 +1,44 @@
+﻿#include "GraphAdding.h"
+#include "GraphAddInstr.h"
+
+#include <fstream>
+#include <filesystem>
+#include <iostream>
+#include <thread>
+#include <chrono>
+
+void CreateGraph::createFile() {
+    std::wstring dir = inputPath();
+    std::wstring name = inputName(dir);
+    unsigned int verticesCount = getVerticesCount();
+    uint64_t edgesCount = getEdgesCount(verticesCount);
+    std::vector<std::pair<unsigned int, unsigned int>> edges;
+
+    edges = getEdges(verticesCount, edgesCount);
+
+    std::wstring filePath = dir + L"/" + name + L".txt";
+    std::ofstream outFile(filePath);
+
+    if (!outFile) {
+        std::wcerr << L"Failed to open file for writing: " << filePath << std::endl;
+        return;
+    }
+
+    outFile << verticesCount << ", " << edgesCount << std::endl;
+
+    for (const auto& edge : edges) {
+        outFile << edge.first << ", " << edge.second << std::endl;
+    }
+
+    outFile.close();
+
+    std::wcout << L"Graph file created successfully: " << filePath << std::endl;
+}
+
+void CreateGraph::Create(Graph obj) {
+    createFile();
+
+    std::this_thread::sleep_for(std::chrono::milliseconds(10'000));
+
+    return obj.makeAction();
+}
